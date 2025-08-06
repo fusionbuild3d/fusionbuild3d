@@ -1,0 +1,15 @@
+<h1>Panel Administratora</h1>
+
+<h2>Zamówienia</h2>
+<ul>
+  {% for order in orders %}
+    <li>{{ order.name }} zamówił: {{ order.product }} (Dostawa: {{ order.delivery }})</li>
+  {% endfor %}
+</ul>
+
+<h2>Opinie</h2>
+<ul>
+  {% for op in opinions %}
+    <li>{{ op.name }} napisał: {{ op.opinion }}</li>
+  {% endfor %}
+</ul>
